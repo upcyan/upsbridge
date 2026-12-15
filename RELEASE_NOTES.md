@@ -1,3 +1,9 @@
+## upcyan.upsbridge 1.4.2
+
+应用包名规范为 `upcyan.upsbridge`（开发者命名空间）。对 fnOS 来说这是一个新应用，与旧名 `upsbridge` 不互通：升级用户需要重装并迁移配置（旧配置在 `/vol1/@appconf/upsbridge/config.json`，拷到 `/vol1/@appconf/upcyan.upsbridge/` 即可）。网关前缀 `/app/upsbridge` 保持不变，桌面入口路径不受影响。
+
+---
+
 ## upsbridge 1.4.1
 
 修 1.4.0 的启动失败，并在本版内补上桌面网关形态下页面「正在读取…」的修复（前端接口路径改相对路径）。
