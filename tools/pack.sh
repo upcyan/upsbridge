@@ -20,8 +20,9 @@ ROOT="$(cd .. && pwd)"
 SRC="$ROOT/app"
 DIST="$ROOT/dist"
 
+NAME="$(awk -F= '/^appname/{gsub(/[ \t]/,"",$2);print $2}' "$SRC/manifest")"
 VER="$(awk -F= '/^version/{gsub(/[ \t]/,"",$2);print $2}' "$SRC/manifest")"
-OUT="$DIST/upsbridge_${VER}.fpk"
+OUT="$DIST/${NAME}_${VER}.fpk"
 mkdir -p "$DIST"
 
 rm -rf "$SRC/target/upsbridge/__pycache__"
@@ -38,7 +39,7 @@ rm -rf "$SRC/target/ui" && cp -r "$SRC/ui" "$SRC/target/ui"
 
 # 签名打包
 ( cd "$ROOT" && /usr/trim/bin/fnpack build -d ./app )
-mv "$ROOT/upsbridge.fpk" "$OUT"
+mv "$ROOT/${NAME}.fpk" "$OUT"
 
 echo "built: $OUT"
 echo "--- fpk ---"; tar -tzf "$OUT" | sort
