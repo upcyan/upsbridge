@@ -14,4 +14,4 @@ checkport             = false
 ctl_stop              = true
 desktop_uidir         = ui
 desktop_applaunchname = upcyan.upsbridge.main
-changelog             = v1.4.3<br>- 开发者显示名修正为 upcyan（应用中心「开发者」一栏），无功能变化<br>v1.4.2<br>- 应用包名规范为 upcyan.upsbridge，旧版用户卸载重装并迁移配置<br>v1.4.1<br>- 修复：前端接口路径改为相对路径，修复桌面网关形态下页面一直「正在读取…」的问题
+changelog             = v1.4.3<br>- 修复文案错误<br>v1.4.2<br>- 应用包名规范为 upcyan.upsbridge，旧版用户卸载重装并迁移配置<br>v1.4.1<br>- 修复：前端接口路径改为相对路径，修复桌面网关形态下页面一直「正在读取…」的问题
