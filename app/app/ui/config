@@ -1,0 +1,19 @@
+{
+  ".url": {
+    "upsbridge.main": {
+      "noDisplay": false,
+      "allUsers": true,
+      "fileTypes": [],
+      "control": {
+        "accessPerm": "editable"
+      },
+      "protocol": "",
+      "gatewayPrefix": "/app/upsbridge",
+      "gatewaySocket": "upsbridge.sock",
+      "title": "UPS 断电联动",
+      "icon": "images/logo_{0}.png",
+      "type": "iframe",
+      "url": "/app/upsbridge/"
+    }
+  }
+}
